@@ -1,0 +1,6 @@
+{
+  "name": "Daily Expense Tracker",
+  "description": "An interactive, beautiful dashboard to track daily expenses, set category budgets, and analyze spending patterns with real-time reports and visual charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
